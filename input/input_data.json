@@ -1,0 +1,50 @@
+{
+  "material": {
+    "E": 210000000000.0
+  },
+  "section": {
+    "I_base": 0.0008,
+    "y_max": 0.1815
+  },
+  "mesh": [
+    {
+      "x_start": 0.0,
+      "x_end": 12.0,
+      "elements": 120,
+      "I_multiplier": 1.0
+    },
+    {
+      "x_start": 12.0,
+      "x_end": 18.0,
+      "elements": 60,
+      "I_multiplier": 2.0
+    }
+  ],
+  "loads": {
+    "distributed": [
+      {
+        "x_start": 0.0,
+        "x_end": 12.0,
+        "w": -12000.0
+      }
+    ],
+    "point": [
+      {
+        "x": 18.0,
+        "P": -120000.0,
+        "dof": "v"
+      }
+    ]
+  },
+  "boundary_conditions": [
+    {
+      "x": 0.0,
+      "type": "fixed"
+    },
+    {
+      "x": 12.0,
+      "type": "roller"
+    }
+  ],
+  "hinges": []
+}
